@@ -1,12 +1,121 @@
 {
- "app_title": "Gate to Stars - Starfield Configurator",
- "launch_shortcut": "SFSE",
- "steps": [
-  {"id":"display_aspect_ratio","step":1,"title":"1. Select Your Monitor Aspect Ratio","description":"Standard 16:9 is selected by default. Switching to 21:9 Ultrawide enables all ultrawide UI fixes, 3440x1440 cutscenes, and swaps 16:9 scopes for 21:9 scopes.","type":"aspect_ratio_switch","separator_name":"UI Ultrawide Only - 21x9 Displays","sixteen_nine_only_mods":["Optimized Scopes for 16x9"],"default_mode":"16_9","options":{"16_9":{"label":"Standard Monitor (16:9) — Default","sublabel":"Best for 1080p, 1440p, and 4K displays. Enables 16:9 scopes."},"21_9":{"label":"Ultrawide Monitor (21:9)","sublabel":"Enables all 21:9 UI patches, 21:9 scopes, and 3440x1440 60FPS cutscenes."}}},
-  {"id":"hud_presets","step":2,"title":"2. HUD Layout Preset","description":"Choose one HUD style below, or select Default StarUI to disable all presets.","type":"separator_single_radio","separator_name":"HUD PRESETS","allow_none":true,"none_label":"Default StarUI Look (No Preset)"},
-  {"id":"subtitles_and_fonts","step":3,"title":"3. Enhanced Subtitles & Fonts","description":"Keep enabled for English. Disable only if you experience font or character issues in non-English game versions.","type":"separator_batch_toggle","separator_name":"SUBTITLES & FONTS","enabled_label":"Enabled (Recommended for English)","disabled_label":"Disabled (Compatibility mode for non-English languages)"},
-  {"id":"alternate_start","step":4,"title":"4. Game Start Experience","description":"Choose between the Roleplayers Alternate Start mod or the original vanilla Vectera mining intro.","type":"separator_batch_toggle","separator_name":"Alternate Start","enabled_label":"Roleplayers Alternate Start (Enabled)","disabled_label":"Vanilla Starfield Intro (Disabled)"},
-  {"id":"rtx50_dlss5","step":5,"title":"5. NVIDIA RTX 50 Series — DLSS 5 (Performance Heavy)","description":"Enable ONLY if you have an NVIDIA RTX 50-series GPU. Cannot be combined with Luma Native HDR.","type":"separator_batch_toggle","separator_name":"DLSS 5 -Performance heavy-","conflicts_with":"luma_hdr","enabled_label":"Enabled (RTX 50 Series Only)","disabled_label":"Disabled (Recommended for RTX 20/30/40 & AMD)"},
-  {"id":"luma_hdr","step":6,"title":"6. Luma Native HDR & ReShade Helper","description":"Enhanced native HDR implementation. Use only on HDR displays and WITHOUT DLSS 5.","type":"separator_batch_toggle","separator_name":"Luma - HDR - Use this without DLSS 5.","conflicts_with":"rtx50_dlss5","enabled_label":"Enabled (HDR Displays)","disabled_label":"Disabled (Standard SDR / Default)"}
- ]
+  "app_title": "Gate to Stars - Starfield Configurator",
+  "launch_shortcut": "SFSE",
+  "steps": [
+    {
+      "id": "display_aspect_ratio",
+      "step": 1,
+      "title": "1. Select Your Monitor Aspect Ratio",
+      "description": "Standard 16:9 is selected by default. Switching to 21:9 Ultrawide enables all ultrawide UI fixes, 3440x1440 cutscenes, and swaps 16:9 scopes for 21:9 scopes.",
+      "type": "aspect_ratio_switch",
+      "separator_name": "UI Ultrawide Only - 21x9 Displays",
+      "sixteen_nine_only_mods": [
+        "Optimized Scopes for 16x9"
+      ],
+      "default_mode": "16_9",
+      "options": {
+        "16_9": {
+          "label": "Standard Monitor (16:9) — Default",
+          "sublabel": "Best for 1080p, 1440p, and 4K displays. Enables 16:9 scopes."
+        },
+        "21_9": {
+          "label": "Ultrawide Monitor (21:9)",
+          "sublabel": "Enables all 21:9 UI patches, 21:9 scopes, and 3440x1440 60FPS cutscenes."
+        }
+      }
+    },
+    {
+      "id": "hud_presets",
+      "step": 2,
+      "title": "2. HUD Layout Preset",
+      "description": "Choose one HUD style below, or select Default StarUI to disable all presets.",
+      "type": "separator_single_radio",
+      "separator_name": "HUD PRESETS",
+      "allow_none": true,
+      "none_label": "Default StarUI Look (No Preset)"
+    },
+    {
+      "id": "subtitles_and_fonts",
+      "step": 3,
+      "title": "3. Enhanced Subtitles & Fonts",
+      "description": "Keep enabled for English. Disable only if you experience font or character issues in non-English game versions.",
+      "type": "separator_batch_toggle",
+      "separator_name": "SUBTITLES & FONTS",
+      "enabled_label": "Enabled (Recommended for English)",
+      "disabled_label": "Disabled (Compatibility mode for non-English languages)"
+    },
+    {
+      "id": "alternate_start",
+      "step": 4,
+      "title": "4. Game Start Experience",
+      "description": "Choose between the Roleplayers Alternate Start mod or the original vanilla Vectera mining intro.",
+      "type": "separator_batch_toggle",
+      "separator_name": "Alternate Start",
+      "enabled_label": "Roleplayers Alternate Start (Enabled)",
+      "disabled_label": "Vanilla Starfield Intro (Disabled)"
+    },
+    {
+      "id": "rtx50_dlss5",
+      "step": 5,
+      "title": "5. NVIDIA RTX 50 Series — DLSS 5 (Performance Heavy)",
+      "description": "Enable ONLY if you have an NVIDIA RTX 50-series GPU. Cannot be combined with Luma Native HDR.",
+      "type": "separator_batch_toggle",
+      "separator_name": "DLSS 5 -Performance heavy-",
+      "conflicts_with": "luma_hdr",
+      "enabled_label": "Enabled (RTX 50 Series Only)",
+      "disabled_label": "Disabled (Recommended for RTX 20/30/40 & AMD)"
+    },
+    {
+      "id": "luma_hdr",
+      "step": 6,
+      "title": "6. Luma Native HDR & ReShade Helper",
+      "description": "Enhanced native HDR implementation. Use only on HDR displays and WITHOUT DLSS 5.",
+      "type": "separator_batch_toggle",
+      "separator_name": "Luma - HDR - Use this without DLSS 5.",
+      "conflicts_with": "rtx50_dlss5",
+      "enabled_label": "Enabled (HDR Displays)",
+      "disabled_label": "Disabled (Standard SDR / Default)"
+    },
+    {
+      "id": "spacefaring_economy",
+      "step": 7,
+      "title": "7. Spacefaring Economy (+ Patches)",
+      "description": "Rebalances ship, part, and rare resource prices. Automatically toggles Patch - SPE x Spacefaring Economy and GTS Economy Patch by Sonic.",
+      "type": "mod_list_toggle",
+      "meta_mod": "Spacefaring Economy",
+      "mod_names": [
+        "Spacefaring Economy",
+        "Patch - SPE x Spacefaring Economy",
+        "GTS Economy Patch by Sonic"
+      ],
+      "enabled_label": "Enabled (+ Patches)",
+      "disabled_label": "Disabled"
+    },
+    {
+      "id": "cost_of_spacing",
+      "step": 8,
+      "title": "8. Cost Of Spacing",
+      "description": "Introduces realistic fuel, docking, and space travel expenses.",
+      "type": "mod_list_toggle",
+      "meta_mod": "Cost Of Spacing",
+      "mod_names": [
+        "Cost Of Spacing"
+      ],
+      "enabled_label": "Enabled",
+      "disabled_label": "Disabled"
+    },
+    {
+      "id": "cost_of_living",
+      "step": 9,
+      "title": "9. Cost Of Living - Simple Taxes",
+      "description": "Adds periodic taxes and outpost/property upkeep fees.",
+      "type": "mod_list_toggle",
+      "meta_mod": "Cost Of Living - Simple Taxes",
+      "mod_names": [
+        "Cost Of Living - Simple Taxes"
+      ],
+      "enabled_label": "Enabled",
+      "disabled_label": "Disabled"
+    }
+  ]
 }
