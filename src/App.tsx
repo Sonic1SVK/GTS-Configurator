@@ -31,14 +31,10 @@ export default function App() {
   const otherSteps = state.rules.steps.filter((s) => s.type !== "aspect_ratio_switch");
   return (
     <div className="h-screen flex flex-col bg-[#0b0f19] text-slate-100 select-none overflow-hidden text-sm">
-      <div className="relative h-20 w-full overflow-hidden border-b border-slate-800 shrink-0">
-        <img src="/gts-banner.png" alt="Starfield Gate to Stars" className="w-full h-full object-cover object-center opacity-85" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0e1320] via-[#0e1320]/40 to-transparent" />
-      </div>
-      <header className="px-4 py-2 border-b border-slate-800 bg-[#0e1320] flex items-center justify-between gap-3 shrink-0">
-        <div className="flex items-center gap-2.5 min-w-0">
-          <img src="/gts-logo.ico" alt="GTS" className="w-9 h-9 shrink-0 rounded-full border border-slate-700" />
-          <div className="min-w-0"><h1 className="text-base font-bold tracking-wide text-slate-100 leading-tight">{state.rules.app_title}</h1><p className="text-[11px] text-slate-400 truncate">Profile: <span className="text-sky-400 font-medium">{state.profile}</span> • {state.root}</p></div>
+      <header className="px-4 py-2.5 border-b border-slate-800 bg-gradient-to-r from-[#0e1320] via-[#111827] to-[#0e1320] flex items-center justify-between gap-3 shrink-0">
+        <div className="flex items-center gap-3 min-w-0">
+          <img src="/gts-banner.png" alt="Starfield Gate to Stars" className="h-16 w-auto shrink-0 rounded border border-slate-700/80 shadow-md object-contain" />
+          <div className="min-w-0"><h1 className="text-base font-bold tracking-wide text-slate-100 leading-tight">{state.rules.app_title}</h1><p className="text-[11px] text-slate-400 truncate mt-0.5">Profile: <span className="text-sky-400 font-medium">{state.profile}</span> • {state.root}</p></div>
         </div>
         <div className="flex items-center gap-2 shrink-0">
           {busy.length > 0 && <div role="alert" className="flex items-center gap-1.5 rounded border border-amber-500/50 bg-amber-500/15 px-2.5 py-1 text-xs text-amber-300"><AlertTriangle className="w-3.5 h-3.5 shrink-0 text-amber-400" /> Close {busy.join(" & ")}</div>}
@@ -56,7 +52,7 @@ export default function App() {
                 <div>
                   <div className="flex items-center justify-between gap-2"><h2 className="text-sm font-semibold text-slate-100">{step.title}</h2>{modMeta?.nexus_url && <a href={modMeta.nexus_url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-[11px] text-sky-400 hover:text-sky-300 shrink-0">Nexus {modMeta.version ? `v${modMeta.version}` : ""} <ExternalLink className="w-3 h-3" /></a>}</div>
                   <p className="mt-0.5 mb-1.5 text-[11px] text-slate-400 leading-snug">{step.description}</p>
-                  {modMeta?.description && <p className="mb-2 text-[11px] text-slate-300/90 bg-slate-950/60 border border-slate-800/80 rounded p-2 line-clamp-3" title={modMeta.description}>{modMeta.description}</p>}
+                  {modMeta?.description && <p className="mb-2 text-[11px] text-slate-300/90 bg-slate-950/60 border border-slate-800/80 rounded p-2 max-h-20 overflow-y-auto leading-relaxed" title={modMeta.description}>{modMeta.description}</p>}
                 </div>
                 {state.missing.includes(step.id) ? <p className="text-xs text-amber-300">Mod or separator not found in this profile.</p> : (<div>{value == null && <p className="mb-1.5 text-[11px] text-sky-400">Custom mix detected (untouched unless changed).</p>}<div className={`grid gap-1.5 ${isRadio ? "grid-cols-1" : "grid-cols-2"}`}>{items.map(([k, label]) => (<Choice key={k} on={value === k} label={label} onClick={() => choose(step, k)} />))}</div></div>)}
               </section>
