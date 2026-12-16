@@ -80,13 +80,12 @@
       "id": "spacefaring_economy",
       "step": 7,
       "title": "7. Spacefaring Economy (+ Patches)",
-      "description": "Rebalances ship, part, and rare resource prices. Automatically toggles Patch - SPE x Spacefaring Economy and GTS Economy Patch by Sonic.",
+      "description": "Rebalances ship, part, and rare resource prices. Automatically toggles Patch - SPE x Spacefaring Economy.",
       "type": "mod_list_toggle",
       "meta_mod": "Spacefaring Economy",
       "mod_names": [
         "Spacefaring Economy",
-        "Patch - SPE x Spacefaring Economy",
-        "GTS Economy Patch by Sonic"
+        "Patch - SPE x Spacefaring Economy"
       ],
       "enabled_label": "Enabled (+ Patches)",
       "disabled_label": "Disabled"
